@@ -75,10 +75,10 @@
     },
     "Q4": {
       "quarter": "Q4",
-      "updated": "2026-12-24",
-      "collected_at": "2026-12-24T19:51:43Z",
+      "updated": "2026-12-25",
+      "collected_at": "2026-12-25T19:39:12Z",
       "stale": {
-        "period": "2026-10-01 to 2026-12-24",
+        "period": "2026-10-01 to 2026-12-25",
         "data": {
           "total": 0,
           "merged": 0,
@@ -94,7 +94,7 @@
         }
       },
       "review": {
-        "period": "2026-10-01 to 2026-12-24",
+        "period": "2026-10-01 to 2026-12-25",
         "data": {
           "total": 0,
           "merged": 0,
